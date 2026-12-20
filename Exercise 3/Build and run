@@ -1,0 +1,4 @@
+Build and run:
+
+docker build -t python-server .
+docker run -p 9090:8080 python-server
