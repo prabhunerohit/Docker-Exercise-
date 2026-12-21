@@ -1,0 +1,7 @@
+Build and run:
+
+docker scout version
+
+docker tag python-server:latest python-webserver:latest
+
+docker scout cves python-webserver:latest
