@@ -1,0 +1,11 @@
+Download & Install Python https://www.python.org/downloads/windows/
+
+Verify python --version or py --version
+
+Install flask
+python -m pip install flask
+
+Verify Flask installation
+python -m pip show flask
+
+Then run "python app/wsgi.py"

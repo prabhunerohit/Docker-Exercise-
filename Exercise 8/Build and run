@@ -1,2 +1,4 @@
 docker build -t file-reader .
-docker run file-reader
+docker run -v "$(pwd)/data.txt:/data/data.txt" file-reader
+
+docker run --rm -v "${PWD}\data.txt:/data/data.txt" file-reader
