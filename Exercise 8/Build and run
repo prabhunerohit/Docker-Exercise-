@@ -1,0 +1,2 @@
+docker build -t file-reader .
+docker run file-reader
